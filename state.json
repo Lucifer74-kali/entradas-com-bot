@@ -1,0 +1,2760 @@
+{
+ "cancelados": [
+  "21740121",
+  "21740122",
+  "21740124",
+  "21740125",
+  "21877371",
+  "21877426",
+  "21877427",
+  "21877689",
+  "21877779",
+  "21877889"
+ ],
+ "ciudades": {
+  "A Coruña": {
+   "p": "15",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Agoncillo": {
+   "p": "26",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Albacete": {
+   "p": "25",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Aldea del FRESNO": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Alicante": {
+   "p": "03",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Almería": {
+   "p": "04",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Andorra": {
+   "p": "44",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Aranda de Duero": {
+   "p": "09",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Arantei": {
+   "p": "36",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Arguedas": {
+   "p": "31",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Arroyo de la Encomienda": {
+   "p": "47",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Arroyomolinos": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Arucas": {
+   "p": "35",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Arzúa": {
+   "p": "15",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Avilés": {
+   "p": "33",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Badajoz": {
+   "p": "06",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Badalona": {
+   "p": "08",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Baeza": {
+   "p": "23",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Barberà del Vallès": {
+   "p": "08",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Barcelona": {
+   "p": "",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Bargas": {
+   "p": "45",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Benalmádena": {
+   "p": "29",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Benidorm": {
+   "p": "03",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Benidorm (ALICANTE)": {
+   "p": "03",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Berriatua, BIZKAIA": {
+   "p": "",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Besalú": {
+   "p": "17",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Bilbao": {
+   "p": "48",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Boadilla del Monte": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Buitrago de Lozoya": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Burgos": {
+   "p": "09",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Cartaya": {
+   "p": "21",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Casarrubios del Monte": {
+   "p": "45",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Castellón de la Plana": {
+   "p": "12",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Cerdanyola del Vallès": {
+   "p": "08",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Chapinería": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Chiclana de la FRONTERA": {
+   "p": "11",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Ciudad Real": {
+   "p": "13",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Ciudad Real (Ciudad Real)": {
+   "p": "13",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Cuenca": {
+   "p": "16",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Cullera": {
+   "p": "46",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Cáceres": {
+   "p": "10",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Cádiz": {
+   "p": "11",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Córdoba": {
+   "p": "14",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Donostia-San Sebastián": {
+   "p": "20",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Dos HERMANAS": {
+   "p": "41",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Enciso": {
+   "p": "26",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Espinardo": {
+   "p": "30",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Estepona": {
+   "p": "29",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Etxabarri-Ibiña": {
+   "p": "01",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Ezcakaray": {
+   "p": "26",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Felanitx": {
+   "p": "07",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Formentera del Segura": {
+   "p": "03",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Gijón": {
+   "p": "33",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Girona": {
+   "p": "17",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Granada": {
+   "p": "18",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Guadalajara": {
+   "p": "19",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Haro": {
+   "p": "26",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Huesca": {
+   "p": "22",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Igantzi": {
+   "p": "31",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Jaén": {
+   "p": "23",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Jerez de la FRONTERA - CADIZ": {
+   "p": "11",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "La Cabrera": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "La Canonja": {
+   "p": "43",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "La Lajita": {
+   "p": "35",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "La Pineda": {
+   "p": "43",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Labrada": {
+   "p": "27",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Laguardia": {
+   "p": "01",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Laguna de Duero": {
+   "p": "47",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Las Palmas de Gran Canaria": {
+   "p": "35",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Laserna": {
+   "p": "01",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Leganés": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "León": {
+   "p": "24",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Lisboa": {
+   "p": "",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Lleida": {
+   "p": "25",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Lloret del Mar": {
+   "p": "17",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Logroño": {
+   "p": "26",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Lugo": {
+   "p": "27",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Madrid": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Marratxí,": {
+   "p": "",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Miranda de Ebro": {
+   "p": "09",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Murcia": {
+   "p": "30",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Málaga": {
+   "p": "29",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Mérida": {
+   "p": "06",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Nambroca": {
+   "p": "45",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Oporto": {
+   "p": "",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Ourense": {
+   "p": "32",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Oviedo": {
+   "p": "33",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Palma": {
+   "p": "07",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Pamplona": {
+   "p": "31",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Pedrezuela": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Pontevedra": {
+   "p": "36",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Porto": {
+   "p": "",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Pulianas": {
+   "p": "18",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Reus (TARRAGONA)": {
+   "p": "43",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Rincón de la VICTORIA": {
+   "p": "29",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Sada": {
+   "p": "15",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Salamanca": {
+   "p": "37",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "San Cristóbal de la Laguna": {
+   "p": "38",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "San Cristóbal de la Laguna (Santa Cruz de Tenerife)": {
+   "p": "38",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "San FERNANDO": {
+   "p": "11",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "San Martín de la Vega": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "San Millán de la Cogolla": {
+   "p": "26",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "San Rafael de la Cruz": {
+   "p": "07",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "San Vicente del Raspeig": {
+   "p": "03",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Sant Cugat del Vallès": {
+   "p": "08",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Santa Cruz de Tenerife": {
+   "p": "38",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Santa FAZ": {
+   "p": "03",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Santa Pola": {
+   "p": "03",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Santa Ponça": {
+   "p": "07",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Santa Susanna": {
+   "p": "08",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Santander": {
+   "p": "39",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Santiago de Compostela": {
+   "p": "15",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Santo Domingo de la Calzada": {
+   "p": "26",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Segovia": {
+   "p": "40",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Sevilla": {
+   "p": "41",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Soria": {
+   "p": "42",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Tabernas": {
+   "p": "04",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Tarazona": {
+   "p": "50",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Tarragona": {
+   "p": "",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Terrassa": {
+   "p": "08",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Teruel": {
+   "p": "44",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Toledo": {
+   "p": "45",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Torrejón de Ardoz": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Torrevieja": {
+   "p": "03",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Valencia": {
+   "p": "46",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Valladolid": {
+   "p": "47",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Vicálvaro": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Vigo": {
+   "p": "36",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Vila-Seca": {
+   "p": "43",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Villalba de Duero": {
+   "p": "09",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Villanueva de la Cañada": {
+   "p": "28",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Villava": {
+   "p": "31",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Vitoria-Gasteiz": {
+   "p": "01",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Vizcaya": {
+   "p": "48",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Zamora": {
+   "p": "49",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  },
+  "Zaragoza": {
+   "p": "50",
+   "ts": "2026-12-14T22:06:13.148461+00:00"
+  }
+ },
+ "ciudades_ts": "2026-12-14T22:06:13.148461+00:00",
+ "eventos": [
+  "1428792|palau de arts reina sofia",
+  "1486255|loco club",
+  "1632939|teatro carolina",
+  "1997114|palau de arts reina sofia",
+  "2110202|palau de arts reina sofia",
+  "2508335|palau de arts reina sofia",
+  "3102349|magic museum by yunke",
+  "3291047|sala jerusalem",
+  "3300674|teatro olympia",
+  "3508343|palau de arts reina sofia",
+  "3562760|teatro olympia",
+  "3590980|palau de arts reina sofia",
+  "3668343|palau de arts reina sofia",
+  "3673542|bodega besalduch valls bellmunt",
+  "3673542|restaurante jardines cartuja",
+  "3673542|rex sala siglo xxi",
+  "3690098|loco club",
+  "3757981|sala rock city",
+  "3840914|bohemia",
+  "3875390|roig arena",
+  "3956454|bohemia",
+  "3956454|sala moon valencia",
+  "3979328|sala terra",
+  "3993702|teatro carolina",
+  "3997637|sala terra",
+  "4000431|sala jerusalem",
+  "4017375|bohemia",
+  "4076270|roig arena",
+  "4116940|roig arena",
+  "4149808|roig arena",
+  "4162971|aquopolis cullera",
+  "4165771|sala moon valencia",
+  "4167753|patio de butacas",
+  "4183620|asociacion cultural protectora",
+  "4220180|teatro carolina",
+  "4221910|sala repvblicca",
+  "4228246|roig arena",
+  "4230548|sala moon valencia",
+  "4241094|spook club sunbox",
+  "4248371|sala jerusalem",
+  "4249539|jerusalem club",
+  "4249790|roig arena",
+  "4249825|roig arena",
+  "4263759|carpa circo rebelde de navidad",
+  "4269352|loco club",
+  "4269571|sala jerusalem",
+  "4269967|loco club",
+  "4273448|sala jerusalem",
+  "4277289|discoteca enjoy",
+  "4284264|palau de arts reina sofia",
+  "4284265|palau de arts reina sofia",
+  "4284266|palau de arts reina sofia",
+  "4284267|palau de arts reina sofia",
+  "4284268|palau de arts reina sofia",
+  "4284269|palau de arts reina sofia",
+  "4284270|palau de arts reina sofia",
+  "4284271|palau de arts reina sofia",
+  "4284272|palau de arts reina sofia",
+  "4284273|palau de arts reina sofia",
+  "4284274|palau de arts reina sofia",
+  "4284275|palau de arts reina sofia",
+  "4284276|palau de arts reina sofia",
+  "4284277|palau de arts reina sofia",
+  "4284282|palau de arts reina sofia",
+  "4284285|palau de arts reina sofia",
+  "4284286|palau de arts reina sofia",
+  "4284287|palau de arts reina sofia",
+  "4284288|palau de arts reina sofia",
+  "4284289|palau de arts reina sofia",
+  "4284290|palau de arts reina sofia",
+  "4284291|palau de arts reina sofia",
+  "4293130|peter rock club",
+  "4301161|16 toneladas",
+  "4304221|teatro olympia",
+  "4304558|real club nautico de castellon",
+  "4304560|real club nautico de castellon",
+  "4306003|radio city",
+  "4306699|bohemia",
+  "4306699|sala moon valencia",
+  "4307875|bar nuevo cuenca",
+  "4309664|bar mirlo"
+ ],
+ "heartbeat": "2026-12-14T22:06:13.148461+00:00",
+ "initialized": true,
+ "lista": {
+  "21227467": {
+   "g": "3673542|restaurante jardines cartuja",
+   "i": "2027-01-23T20:00:00+01:00",
+   "n": "La Cena Criminal",
+   "r": "Restaurante Jardines La Cartuja · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-cena-criminal-restaurante-jardines-la-cartuja-21227467/"
+  },
+  "21285515": {
+   "g": "3673542|rex sala siglo xxi",
+   "i": "2027-02-12T20:00:00+01:00",
+   "n": "La Cena Criminal",
+   "r": "REX Sala Siglo XXI · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-cena-criminal-rex-sala-siglo-xxi-21285515/"
+  },
+  "21326369": {
+   "g": "3875390|roig arena",
+   "i": "2028-04-26T20:30:00+02:00",
+   "n": "Eros Ramazzotti - 2028",
+   "r": "Roig Arena · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/eros-ramazzotti-una-historia-importante-world-tour-roig-arena-21326369/"
+  },
+  "21464091": {
+   "g": "4116940|roig arena",
+   "i": "2027-05-10T20:00:00+02:00",
+   "n": "The World of Hans Zimmer A New Dimension",
+   "r": "Roig Arena · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/the-world-of-hans-zimmer-a-new-dimension-roig-arena-21464091/"
+  },
+  "21476377": {
+   "g": "3673542|bodega besalduch valls bellmunt",
+   "i": "2027-02-13T20:00:00+01:00",
+   "n": "La Cena Criminal",
+   "r": "Bodega Besalduch Valls & Bellmunt · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-cena-criminal-bodega-besalduch-valls-bellmunt-21476377/"
+  },
+  "21476396": {
+   "g": "3673542|bodega besalduch valls bellmunt",
+   "i": "2027-04-17T20:00:00+02:00",
+   "n": "La Cena Criminal",
+   "r": "Bodega Besalduch Valls & Bellmunt · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-cena-criminal-bodega-besalduch-valls-bellmunt-21476396/"
+  },
+  "21583655": {
+   "g": "3840914|bohemia",
+   "i": "2027-01-10T18:30:00+01:00",
+   "n": "Animal de compañía - Jorge Bolaños",
+   "r": "La Bohemia · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/animal-de-compania-jorge-bolanos-la-bohemia-21583655/"
+  },
+  "21589741": {
+   "g": "3757981|sala rock city",
+   "i": "2027-03-06T20:00:00+01:00",
+   "n": "The Reytons en Valencia",
+   "r": "Sala Rock City · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/the-reytons-sala-rock-city-21589741/"
+  },
+  "21633762": {
+   "g": "4149808|roig arena",
+   "i": "2027-05-01T21:00:00+02:00",
+   "n": "45 años Seguridad Social y amigos",
+   "r": "Roig Arena · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/45-anos-seguridad-social-y-amigos-roig-arena-21633762/"
+  },
+  "21699011": {
+   "g": "4076270|roig arena",
+   "i": "2027-01-23T21:00:00+01:00",
+   "n": "Carlos Ares",
+   "r": "Roig Arena · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/carlos-ares-roig-arena-21699011/"
+  },
+  "21700062": {
+   "g": "3997637|sala terra",
+   "i": "2027-01-23T19:00:00+01:00",
+   "n": "VOLAVENT",
+   "r": "Sala Terra · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/volavent-sala-terra-21700062/"
+  },
+  "21722081": {
+   "g": "4165771|sala moon valencia",
+   "i": "2027-04-17T21:00:00+02:00",
+   "n": "Miguel Campello - Gira Flamencura",
+   "r": "Sala Moon Valencia · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/miguel-campello-gira-flamencura-sala-moon-valencia-21722081/"
+  },
+  "21740121": {
+   "g": "4167753|patio de butacas",
+   "i": "2027-01-16T19:00:00+01:00",
+   "n": "Hamblet en el Espejo",
+   "r": "El Patio de Butacas · Valencia",
+   "s": "Cancelled",
+   "u": "https://www.entradas.com/event/hamblet-en-el-espejo-el-patio-de-butacas-el-patio-de-butacas-21740121/"
+  },
+  "21740122": {
+   "g": "4167753|patio de butacas",
+   "i": "2027-02-20T19:00:00+01:00",
+   "n": "Hamblet en el Espejo",
+   "r": "El Patio de Butacas · Valencia",
+   "s": "Cancelled",
+   "u": "https://www.entradas.com/event/hamblet-en-el-espejo-el-patio-de-butacas-el-patio-de-butacas-21740122/"
+  },
+  "21740124": {
+   "g": "4167753|patio de butacas",
+   "i": "2027-04-17T19:00:00+02:00",
+   "n": "Hamblet en el Espejo",
+   "r": "El Patio de Butacas · Valencia",
+   "s": "Cancelled",
+   "u": "https://www.entradas.com/event/hamblet-en-el-espejo-el-patio-de-butacas-el-patio-de-butacas-21740124/"
+  },
+  "21740125": {
+   "g": "4167753|patio de butacas",
+   "i": "2027-06-12T19:00:00+02:00",
+   "n": "Hamblet en el Espejo",
+   "r": "El Patio de Butacas · Valencia",
+   "s": "Cancelled",
+   "u": "https://www.entradas.com/event/hamblet-en-el-espejo-el-patio-de-butacas-el-patio-de-butacas-21740125/"
+  },
+  "21877371": {
+   "g": "4183620|asociacion cultural protectora",
+   "i": "2026-12-19T19:00:00+01:00",
+   "n": "Hamblet en el Espejo",
+   "r": "Asociación cultural La Protectora · Valencia",
+   "s": "Cancelled",
+   "u": "https://www.entradas.com/event/hamblet-en-el-espejo-asociacion-cultural-la-protectora-asociacion-cultural-la-protectora-21877371/"
+  },
+  "21877426": {
+   "g": "4167753|patio de butacas",
+   "i": "2027-01-23T19:00:00+01:00",
+   "n": "Hamblet en el Espejo",
+   "r": "El Patio de Butacas · Valencia",
+   "s": "Cancelled",
+   "u": "https://www.entradas.com/event/hamblet-en-el-espejo-el-patio-de-butacas-el-patio-de-butacas-21877426/"
+  },
+  "21877427": {
+   "g": "4167753|patio de butacas",
+   "i": "2027-02-13T19:00:00+01:00",
+   "n": "Hamblet en el Espejo",
+   "r": "El Patio de Butacas · Valencia",
+   "s": "Cancelled",
+   "u": "https://www.entradas.com/event/hamblet-en-el-espejo-el-patio-de-butacas-el-patio-de-butacas-21877427/"
+  },
+  "21877689": {
+   "g": "4167753|patio de butacas",
+   "i": "2027-04-25T19:00:00+02:00",
+   "n": "Hamblet en el Espejo",
+   "r": "El Patio de Butacas · Valencia",
+   "s": "Cancelled",
+   "u": "https://www.entradas.com/event/hamblet-en-el-espejo-el-patio-de-butacas-el-patio-de-butacas-21877689/"
+  },
+  "21877779": {
+   "g": "4167753|patio de butacas",
+   "i": "2027-05-29T19:00:00+02:00",
+   "n": "Hamblet en el Espejo",
+   "r": "El Patio de Butacas · Valencia",
+   "s": "Cancelled",
+   "u": "https://www.entradas.com/event/hamblet-en-el-espejo-el-patio-de-butacas-el-patio-de-butacas-21877779/"
+  },
+  "21877889": {
+   "g": "4167753|patio de butacas",
+   "i": "2027-06-26T19:00:00+02:00",
+   "n": "Hamblet en el Espejo",
+   "r": "El Patio de Butacas · Valencia",
+   "s": "Cancelled",
+   "u": "https://www.entradas.com/event/hamblet-en-el-espejo-el-patio-de-butacas-el-patio-de-butacas-21877889/"
+  },
+  "21897492": {
+   "g": "1486255|loco club",
+   "i": "2027-03-05T21:00:00+01:00",
+   "n": "Rubén Pozo - Valencia",
+   "r": "Loco Club · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/ruben-pozo-loco-club-21897492/"
+  },
+  "21903990": {
+   "g": "4017375|bohemia",
+   "i": "2027-04-25T18:30:00+02:00",
+   "n": "Tabú - Dani Alés",
+   "r": "La Bohemia · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tabu-dani-ales-castellon-la-bohemia-21903990/"
+  },
+  "21952999": {
+   "g": "3956454|bohemia",
+   "i": "2027-01-23T20:00:00+01:00",
+   "n": "Mescalina #RaízLatina en Castellón",
+   "r": "La Bohemia · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/mescalina-raizlatina-la-bohemia-21952999/"
+  },
+  "21953464": {
+   "g": "3956454|sala moon valencia",
+   "i": "2027-02-27T20:30:00+01:00",
+   "n": "Mescalina #RaízLatina en Valencia",
+   "r": "Sala Moon Valencia · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/mescalina-raizlatina-sala-moon-valencia-21953464/"
+  },
+  "21969455": {
+   "g": "1632939|teatro carolina",
+   "i": "2027-03-21T20:30:00+01:00",
+   "n": "LEO MAIELLO \"YO, sin culpa\"",
+   "r": "Teatro Carolina · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/leo-maiello-yo-sin-culpa-valencia-teatro-carolina-21969455/"
+  },
+  "22022204": {
+   "g": "4220180|teatro carolina",
+   "i": "2027-02-12T20:45:00+01:00",
+   "n": "Tabú - Dani Alés",
+   "r": "Teatro Carolina · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tabu-dani-ales-valencia-teatro-carolina-22022204/"
+  },
+  "22031577": {
+   "g": "4221910|sala repvblicca",
+   "i": "2027-02-20T21:30:00+01:00",
+   "n": "Al Safir Tour 2027",
+   "r": "Sala Repvblicca · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/al-safir-tour-2027-sala-repvblicca-22031577/"
+  },
+  "22064924": {
+   "g": "4230548|sala moon valencia",
+   "i": "2027-05-01T21:00:00+02:00",
+   "n": "The Mission",
+   "r": "Sala Moon Valencia · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/the-mission-sala-moon-valencia-22064924/"
+  },
+  "22065839": {
+   "g": "4228246|roig arena",
+   "i": "2027-04-30T20:30:00+02:00",
+   "n": "Lucho RK - Sordo De Un Pie Tour",
+   "r": "Roig Arena · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/lucho-rk-sordo-de-un-pie-tour-roig-arena-22065839/"
+  },
+  "22065845": {
+   "g": "4228246|roig arena",
+   "i": "2027-04-29T20:30:00+02:00",
+   "n": "Lucho RK - Sordo De Un Pie Tour",
+   "r": "Roig Arena · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/lucho-rk-sordo-de-un-pie-tour-roig-arena-22065845/"
+  },
+  "22066047": {
+   "g": "3979328|sala terra",
+   "i": "2027-02-19T19:00:00+01:00",
+   "n": "Los Invaders",
+   "r": "Sala Terra · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/los-invaders-sala-terra-22066047/"
+  },
+  "22078493": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-18T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078493/"
+  },
+  "22078494": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-19T12:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078494/"
+  },
+  "22078495": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-19T16:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078495/"
+  },
+  "22078496": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-19T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078496/"
+  },
+  "22078497": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-19T20:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078497/"
+  },
+  "22078498": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-20T12:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078498/"
+  },
+  "22078499": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-20T16:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078499/"
+  },
+  "22078500": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-20T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078500/"
+  },
+  "22078501": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-21T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078501/"
+  },
+  "22078502": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-21T20:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078502/"
+  },
+  "22078503": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-22T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078503/"
+  },
+  "22078504": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-22T20:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078504/"
+  },
+  "22078505": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-23T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078505/"
+  },
+  "22078506": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-23T20:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078506/"
+  },
+  "22078507": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-26T12:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078507/"
+  },
+  "22078508": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-26T16:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078508/"
+  },
+  "22078509": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-26T17:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078509/"
+  },
+  "22078510": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-27T12:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078510/"
+  },
+  "22078511": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-27T16:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078511/"
+  },
+  "22078512": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-27T17:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078512/"
+  },
+  "22078513": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-28T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078513/"
+  },
+  "22078514": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-29T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078514/"
+  },
+  "22078515": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2026-12-30T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078515/"
+  },
+  "22108041": {
+   "g": "4000431|sala jerusalem",
+   "i": "2027-02-19T21:00:00+01:00",
+   "n": "Drugos",
+   "r": "Sala Jerusalem · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/drugos-sala-jerusalem-22108041/"
+  },
+  "22125201": {
+   "g": "4241094|spook club sunbox",
+   "i": "2027-01-16T20:00:00+01:00",
+   "n": "ZAHARAVE:lite",
+   "r": "Spook Club - Sunbox · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/zaharavelite-spook-club-sunbox-22125201/"
+  },
+  "22149172": {
+   "g": "3673542|restaurante jardines cartuja",
+   "i": "2027-04-09T20:00:00+02:00",
+   "n": "La Cena Criminal",
+   "r": "Restaurante Jardines La Cartuja · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-cena-criminal-restaurante-jardines-la-cartuja-22149172/"
+  },
+  "22150524": {
+   "g": "3993702|teatro carolina",
+   "i": "2026-12-18T20:00:00+01:00",
+   "n": "El Barco Volador",
+   "r": "Teatro Carolina · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/el-barco-volador-teatro-carolina-22150524/"
+  },
+  "22159951": {
+   "g": "4248371|sala jerusalem",
+   "i": "2027-04-02T21:00:00+02:00",
+   "n": "Delgao - El Angelito Tour",
+   "r": "Sala Jerusalem · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/delgao-el-angelito-tour-sala-jerusalem-22159951/"
+  },
+  "22176941": {
+   "g": "4249539|jerusalem club",
+   "i": "2027-02-11T21:00:00+01:00",
+   "n": "Daniela Garsal",
+   "r": "Jerusalem Club · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/daniela-garsal-se-lo-conte-a-las-ninas-y-ahora-a-ustedes-tour-jerusalem-club-22176941/"
+  },
+  "22224545": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-14T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224545/"
+  },
+  "22224546": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-15T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224546/"
+  },
+  "22224547": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-16T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224547/"
+  },
+  "22224548": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-17T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224548/"
+  },
+  "22224549": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-18T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224549/"
+  },
+  "22224550": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-19T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224550/"
+  },
+  "22224551": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-20T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224551/"
+  },
+  "22224552": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-21T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224552/"
+  },
+  "22224553": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-22T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224553/"
+  },
+  "22224554": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-23T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224554/"
+  },
+  "22224555": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-24T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224555/"
+  },
+  "22224556": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-25T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224556/"
+  },
+  "22224557": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-26T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224557/"
+  },
+  "22224558": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-27T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224558/"
+  },
+  "22224559": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-28T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224559/"
+  },
+  "22224560": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-29T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224560/"
+  },
+  "22224561": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-06-30T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224561/"
+  },
+  "22224562": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-01T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224562/"
+  },
+  "22224563": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-02T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224563/"
+  },
+  "22224564": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-03T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224564/"
+  },
+  "22224565": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-04T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224565/"
+  },
+  "22224566": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-05T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224566/"
+  },
+  "22224567": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-06T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224567/"
+  },
+  "22224568": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-07T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224568/"
+  },
+  "22224569": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-08T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224569/"
+  },
+  "22224570": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-09T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224570/"
+  },
+  "22224571": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-10T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224571/"
+  },
+  "22224572": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-11T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224572/"
+  },
+  "22224573": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-12T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224573/"
+  },
+  "22224574": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-13T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224574/"
+  },
+  "22224575": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-14T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224575/"
+  },
+  "22224576": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-15T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224576/"
+  },
+  "22224577": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-16T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224577/"
+  },
+  "22224578": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-17T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224578/"
+  },
+  "22224579": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-18T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224579/"
+  },
+  "22224580": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-19T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224580/"
+  },
+  "22224581": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-20T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224581/"
+  },
+  "22224582": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-21T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224582/"
+  },
+  "22224583": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-22T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224583/"
+  },
+  "22224584": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-23T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224584/"
+  },
+  "22224585": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-24T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224585/"
+  },
+  "22224586": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-25T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224586/"
+  },
+  "22224587": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-26T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224587/"
+  },
+  "22224588": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-27T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224588/"
+  },
+  "22224589": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-28T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224589/"
+  },
+  "22224590": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-29T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224590/"
+  },
+  "22224591": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-30T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224591/"
+  },
+  "22224592": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-07-31T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224592/"
+  },
+  "22224593": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-01T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224593/"
+  },
+  "22224594": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-02T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224594/"
+  },
+  "22224595": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-03T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224595/"
+  },
+  "22224596": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-04T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224596/"
+  },
+  "22224597": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-05T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224597/"
+  },
+  "22224598": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-06T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224598/"
+  },
+  "22224599": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-07T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224599/"
+  },
+  "22224600": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-08T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224600/"
+  },
+  "22224601": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-09T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224601/"
+  },
+  "22224602": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-10T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224602/"
+  },
+  "22224603": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-11T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224603/"
+  },
+  "22224604": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-12T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224604/"
+  },
+  "22224605": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-13T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224605/"
+  },
+  "22224606": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-14T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224606/"
+  },
+  "22224607": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-15T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224607/"
+  },
+  "22224608": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-16T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224608/"
+  },
+  "22224609": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-17T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224609/"
+  },
+  "22224610": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-18T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224610/"
+  },
+  "22224611": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-19T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224611/"
+  },
+  "22224612": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-20T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224612/"
+  },
+  "22224613": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-21T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224613/"
+  },
+  "22224614": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-22T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224614/"
+  },
+  "22224615": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-23T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224615/"
+  },
+  "22224616": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-24T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224616/"
+  },
+  "22224617": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-25T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224617/"
+  },
+  "22224618": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-26T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224618/"
+  },
+  "22224619": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-27T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224619/"
+  },
+  "22224620": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-28T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224620/"
+  },
+  "22224621": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-29T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224621/"
+  },
+  "22224622": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-30T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224622/"
+  },
+  "22224623": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-08-31T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224623/"
+  },
+  "22224624": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-09-01T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224624/"
+  },
+  "22224625": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-09-02T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224625/"
+  },
+  "22224626": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-09-03T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224626/"
+  },
+  "22224627": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-09-04T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224627/"
+  },
+  "22224628": {
+   "g": "4162971|aquopolis cullera",
+   "i": "2027-09-05T00:00:00+02:00",
+   "n": "Aquópolis Cullera",
+   "r": "Aquópolis Cullera · Cullera",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/aquopolis-cullera-aquopolis-cullera-22224628/"
+  },
+  "22229393": {
+   "g": "4220180|teatro carolina",
+   "i": "2027-02-12T18:45:00+01:00",
+   "n": "Tabú - Dani Alés",
+   "r": "Teatro Carolina · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tabu-dani-ales-valencia-teatro-carolina-22229393/"
+  },
+  "22269044": {
+   "g": "4220180|teatro carolina",
+   "i": "2027-01-22T20:45:00+01:00",
+   "n": "Tabú - Dani Alés",
+   "r": "Teatro Carolina · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tabu-dani-ales-valencia-teatro-carolina-22269044/"
+  },
+  "22286934": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-28T19:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286934/"
+  },
+  "22286935": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-27T18:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286935/"
+  },
+  "22286936": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-30T19:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286936/"
+  },
+  "22286938": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-29T19:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286938/"
+  },
+  "22286939": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-23T19:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286939/"
+  },
+  "22286940": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-26T19:30:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286940/"
+  },
+  "22286941": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-25T19:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286941/"
+  },
+  "22286943": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-22T19:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286943/"
+  },
+  "22286944": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-31T12:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286944/"
+  },
+  "22286946": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-24T12:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286946/"
+  },
+  "22286947": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-27T12:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286947/"
+  },
+  "22286948": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-26T17:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286948/"
+  },
+  "22286949": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2026-12-20T18:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286949/"
+  },
+  "22286972": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2027-01-03T12:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286972/"
+  },
+  "22286973": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2027-01-07T19:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286973/"
+  },
+  "22286974": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2027-01-09T17:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286974/"
+  },
+  "22286975": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2027-01-03T18:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286975/"
+  },
+  "22286976": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2027-01-02T19:30:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286976/"
+  },
+  "22286977": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2027-01-02T17:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286977/"
+  },
+  "22286978": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2027-01-08T19:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286978/"
+  },
+  "22286979": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2027-01-10T18:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286979/"
+  },
+  "22286980": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2027-01-05T12:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286980/"
+  },
+  "22286981": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2027-01-09T19:30:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286981/"
+  },
+  "22286982": {
+   "g": "4263759|carpa circo rebelde de navidad",
+   "i": "2027-01-10T12:00:00+01:00",
+   "n": "Circo Rebelde de Navidad",
+   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286982/"
+  },
+  "22296888": {
+   "g": "4228246|roig arena",
+   "i": "2027-04-28T20:30:00+02:00",
+   "n": "Lucho RK - Sordo De Un Pie Tour",
+   "r": "Roig Arena · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/lucho-rk-sordo-de-un-pie-tour-roig-arena-22296888/"
+  },
+  "22300023": {
+   "g": "4220180|teatro carolina",
+   "i": "2027-01-22T18:45:00+01:00",
+   "n": "Tabú - Dani Alés",
+   "r": "Teatro Carolina · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tabu-dani-ales-valencia-teatro-carolina-22300023/"
+  },
+  "22315484": {
+   "g": "4269352|loco club",
+   "i": "2027-04-30T21:45:00+02:00",
+   "n": "Mercromina",
+   "r": "Loco Club · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/mercromina-loco-club-22315484/"
+  },
+  "22317120": {
+   "g": "4269571|sala jerusalem",
+   "i": "2027-02-27T21:00:00+01:00",
+   "n": "Lewis Potter - BRITISHTOUR",
+   "r": "Sala Jerusalem · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/lewis-potter-britishtour-sala-jerusalem-22317120/"
+  },
+  "22319764": {
+   "g": "4269967|loco club",
+   "i": "2027-04-04T20:15:00+02:00",
+   "n": "Noan en Valencia",
+   "r": "Loco Club · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/noan-viaje-de-vuelta-a-casa-tour-loco-club-22319764/"
+  },
+  "22336235": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-02T19:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336235/"
+  },
+  "22336236": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-03T12:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336236/"
+  },
+  "22336237": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-03T16:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336237/"
+  },
+  "22336238": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-03T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336238/"
+  },
+  "22336239": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-03T20:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336239/"
+  },
+  "22336240": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-04T12:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336240/"
+  },
+  "22336241": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-04T16:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336241/"
+  },
+  "22336242": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-04T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336242/"
+  },
+  "22336243": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-05T12:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336243/"
+  },
+  "22336244": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-08T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336244/"
+  },
+  "22336245": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-09T12:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336245/"
+  },
+  "22336246": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-09T16:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336246/"
+  },
+  "22336247": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-09T18:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336247/"
+  },
+  "22336248": {
+   "g": "3102349|magic museum by yunke",
+   "i": "2027-01-10T12:00:00+01:00",
+   "n": "Tour Museo de la Magia",
+   "r": "Magic Museum by Yunke · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22336248/"
+  },
+  "22338021": {
+   "g": "4273448|sala jerusalem",
+   "i": "2027-03-13T20:00:00+01:00",
+   "n": "Vega",
+   "r": "Sala Jerusalem · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/vega-sala-jerusalem-22338021/"
+  },
+  "22391890": {
+   "g": "4249790|roig arena",
+   "i": "2026-12-16T20:30:00+01:00",
+   "n": "Raya Real - Concierto de navidad en Valencia",
+   "r": "Roig Arena · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/raya-real-con-alegria-roig-arena-22391890/"
+  },
+  "22392964": {
+   "g": "3690098|loco club",
+   "i": "2027-04-25T20:15:00+02:00",
+   "n": "Zetazen",
+   "r": "Loco Club · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/zetazen-loco-club-22392964/"
+  },
+  "22427473": {
+   "g": "4293130|peter rock club",
+   "i": "2027-02-05T21:00:00+01:00",
+   "n": "Poetas Puestos + Els Cigüenyos",
+   "r": "Peter Rock Club · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/poetas-puestos-peter-rock-club-22427473/"
+  },
+  "22433388": {
+   "g": "2508335|palau de arts reina sofia",
+   "i": "2026-12-16T18:30:00+01:00",
+   "n": "Lohengrin",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/lohengrin-palau-de-les-arts-reina-sofia-22433388/"
+  },
+  "22433389": {
+   "g": "2508335|palau de arts reina sofia",
+   "i": "2026-12-19T18:30:00+01:00",
+   "n": "Lohengrin",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/lohengrin-palau-de-les-arts-reina-sofia-22433389/"
+  },
+  "22433390": {
+   "g": "2508335|palau de arts reina sofia",
+   "i": "2026-12-22T18:30:00+01:00",
+   "n": "Lohengrin",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/lohengrin-palau-de-les-arts-reina-sofia-22433390/"
+  },
+  "22433392": {
+   "g": "3668343|palau de arts reina sofia",
+   "i": "2026-12-18T19:30:00+01:00",
+   "n": "OCV - Antonello Manacorda",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/ocv-antonello-manacorda-palau-de-les-arts-reina-sofia-22433392/"
+  },
+  "22433393": {
+   "g": "2110202|palau de arts reina sofia",
+   "i": "2027-01-21T19:30:00+01:00",
+   "n": "La Clemenza di Tito",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-clemenza-di-tito-palau-de-les-arts-reina-sofia-22433393/"
+  },
+  "22433394": {
+   "g": "2110202|palau de arts reina sofia",
+   "i": "2027-01-24T18:00:00+01:00",
+   "n": "La Clemenza di Tito",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-clemenza-di-tito-palau-de-les-arts-reina-sofia-22433394/"
+  },
+  "22433395": {
+   "g": "2110202|palau de arts reina sofia",
+   "i": "2027-01-26T19:30:00+01:00",
+   "n": "La Clemenza di Tito",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-clemenza-di-tito-palau-de-les-arts-reina-sofia-22433395/"
+  },
+  "22433396": {
+   "g": "2110202|palau de arts reina sofia",
+   "i": "2027-01-29T19:30:00+01:00",
+   "n": "La Clemenza di Tito",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-clemenza-di-tito-palau-de-les-arts-reina-sofia-22433396/"
+  },
+  "22433397": {
+   "g": "2110202|palau de arts reina sofia",
+   "i": "2027-01-31T18:00:00+01:00",
+   "n": "La Clemenza di Tito",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-clemenza-di-tito-palau-de-les-arts-reina-sofia-22433397/"
+  },
+  "22433398": {
+   "g": "4284264|palau de arts reina sofia",
+   "i": "2027-02-21T19:00:00+01:00",
+   "n": "Andrè Schuen - Lied",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/andre-schuen-lied-palau-de-les-arts-reina-sofia-22433398/"
+  },
+  "22433399": {
+   "g": "4284265|palau de arts reina sofia",
+   "i": "2027-02-04T19:30:00+01:00",
+   "n": "Lise Davidsen & Christopher Maltan",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/lise-davidsen-christopher-maltan-palau-de-les-arts-reina-sofia-22433399/"
+  },
+  "22433400": {
+   "g": "4284266|palau de arts reina sofia",
+   "i": "2027-02-12T19:30:00+01:00",
+   "n": "OCV - Mikko Franck",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/ocv-mikko-franck-palau-de-les-arts-reina-sofia-22433400/"
+  },
+  "22433401": {
+   "g": "4284267|palau de arts reina sofia",
+   "i": "2027-02-28T18:00:00+01:00",
+   "n": "Simon Boccanegra",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/simon-boccanegra-palau-de-les-arts-reina-sofia-22433401/"
+  },
+  "22433402": {
+   "g": "4284267|palau de arts reina sofia",
+   "i": "2027-03-03T19:30:00+01:00",
+   "n": "Simon Boccanegra",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/simon-boccanegra-palau-de-les-arts-reina-sofia-22433402/"
+  },
+  "22433403": {
+   "g": "4284267|palau de arts reina sofia",
+   "i": "2027-03-07T18:00:00+01:00",
+   "n": "Simon Boccanegra",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/simon-boccanegra-palau-de-les-arts-reina-sofia-22433403/"
+  },
+  "22433404": {
+   "g": "4284267|palau de arts reina sofia",
+   "i": "2027-03-10T19:30:00+01:00",
+   "n": "Simon Boccanegra",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/simon-boccanegra-palau-de-les-arts-reina-sofia-22433404/"
+  },
+  "22433405": {
+   "g": "4284267|palau de arts reina sofia",
+   "i": "2027-03-13T19:00:00+01:00",
+   "n": "Simon Boccanegra",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/simon-boccanegra-palau-de-les-arts-reina-sofia-22433405/"
+  },
+  "22433406": {
+   "g": "4284268|palau de arts reina sofia",
+   "i": "2027-03-04T19:30:00+01:00",
+   "n": "OCV - Sir John Eliot Gardiner",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/ocv-sir-john-eliot-gardiner-palau-de-les-arts-reina-sofia-22433406/"
+  },
+  "22433407": {
+   "g": "4284269|palau de arts reina sofia",
+   "i": "2027-03-06T19:00:00+01:00",
+   "n": "Georg Zeppenfeld - Lied",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/georg-zeppenfeld-lied-palau-de-les-arts-reina-sofia-22433407/"
+  },
+  "22433408": {
+   "g": "4284270|palau de arts reina sofia",
+   "i": "2027-03-11T19:30:00+01:00",
+   "n": "Lisette Oropesa - Grans Veus",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/lisette-oropesa-grans-veus-palau-de-les-arts-reina-sofia-22433408/"
+  },
+  "22433409": {
+   "g": "4284271|palau de arts reina sofia",
+   "i": "2027-04-18T19:00:00+02:00",
+   "n": "Camilla Nylund - Lied",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/camilla-nylund-lied-palau-de-les-arts-reina-sofia-22433409/"
+  },
+  "22433410": {
+   "g": "4284272|palau de arts reina sofia",
+   "i": "2027-04-24T19:00:00+02:00",
+   "n": "Nixon in China",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/nixon-in-china-palau-de-les-arts-reina-sofia-22433410/"
+  },
+  "22433411": {
+   "g": "4284272|palau de arts reina sofia",
+   "i": "2027-04-28T19:30:00+02:00",
+   "n": "Nixon in China",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/nixon-in-china-palau-de-les-arts-reina-sofia-22433411/"
+  },
+  "22433412": {
+   "g": "4284272|palau de arts reina sofia",
+   "i": "2027-04-30T19:30:00+02:00",
+   "n": "Nixon in China",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/nixon-in-china-palau-de-les-arts-reina-sofia-22433412/"
+  },
+  "22433413": {
+   "g": "4284272|palau de arts reina sofia",
+   "i": "2027-05-02T18:00:00+02:00",
+   "n": "Nixon in China",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/nixon-in-china-palau-de-les-arts-reina-sofia-22433413/"
+  },
+  "22433414": {
+   "g": "4284273|palau de arts reina sofia",
+   "i": "2027-05-20T19:30:00+02:00",
+   "n": "OCV - Sir Mark Elder - II",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/ocv-sir-mark-elder-ii-palau-de-les-arts-reina-sofia-22433414/"
+  },
+  "22433415": {
+   "g": "4284274|palau de arts reina sofia",
+   "i": "2027-06-03T19:00:00+02:00",
+   "n": "Sabine Devieilhe - Lied",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/sabine-devieilhe-lied-palau-de-les-arts-reina-sofia-22433415/"
+  },
+  "22433416": {
+   "g": "4284275|palau de arts reina sofia",
+   "i": "2027-06-04T19:30:00+02:00",
+   "n": "Adriana Lecouvreur",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/adriana-lecouvreur-palau-de-les-arts-reina-sofia-22433416/"
+  },
+  "22433417": {
+   "g": "4284275|palau de arts reina sofia",
+   "i": "2027-06-09T19:30:00+02:00",
+   "n": "Adriana Lecouvreur",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/adriana-lecouvreur-palau-de-les-arts-reina-sofia-22433417/"
+  },
+  "22433418": {
+   "g": "4284275|palau de arts reina sofia",
+   "i": "2027-06-12T19:00:00+02:00",
+   "n": "Adriana Lecouvreur",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/adriana-lecouvreur-palau-de-les-arts-reina-sofia-22433418/"
+  },
+  "22433419": {
+   "g": "4284275|palau de arts reina sofia",
+   "i": "2027-06-15T19:30:00+02:00",
+   "n": "Adriana Lecouvreur",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/adriana-lecouvreur-palau-de-les-arts-reina-sofia-22433419/"
+  },
+  "22433420": {
+   "g": "4284275|palau de arts reina sofia",
+   "i": "2027-06-17T19:30:00+02:00",
+   "n": "Adriana Lecouvreur",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/adriana-lecouvreur-palau-de-les-arts-reina-sofia-22433420/"
+  },
+  "22433421": {
+   "g": "4284276|palau de arts reina sofia",
+   "i": "2027-06-10T19:30:00+02:00",
+   "n": "OCV - Vasily Petrenko",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/ocv-vasily-petrenko-palau-de-les-arts-reina-sofia-22433421/"
+  },
+  "22433422": {
+   "g": "4284277|palau de arts reina sofia",
+   "i": "2027-07-01T19:30:00+02:00",
+   "n": "OCV - Philippe Jordan",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/ocv-philippe-jordan-palau-de-les-arts-reina-sofia-22433422/"
+  },
+  "22433427": {
+   "g": "1428792|palau de arts reina sofia",
+   "i": "2027-01-27T19:30:00+01:00",
+   "n": "Al Ayre Español",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/al-ayre-espanol-palau-de-les-arts-reina-sofia-22433427/"
+  },
+  "22433428": {
+   "g": "4284285|palau de arts reina sofia",
+   "i": "2027-02-12T19:30:00+01:00",
+   "n": "Le Murmure des Songes",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/le-murmure-des-songes-palau-de-les-arts-reina-sofia-22433428/"
+  },
+  "22433429": {
+   "g": "4284282|palau de arts reina sofia",
+   "i": "2027-02-14T12:00:00+01:00",
+   "n": "Matins a les Arts",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/matins-a-les-arts-palau-de-les-arts-reina-sofia-22433429/"
+  },
+  "22433430": {
+   "g": "3590980|palau de arts reina sofia",
+   "i": "2027-02-18T19:30:00+01:00",
+   "n": "Rancapino Chico",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/rancapino-chico-palau-de-les-arts-reina-sofia-22433430/"
+  },
+  "22433431": {
+   "g": "4284282|palau de arts reina sofia",
+   "i": "2027-04-04T12:00:00+02:00",
+   "n": "Matins a les Arts",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/matins-a-les-arts-palau-de-les-arts-reina-sofia-22433431/"
+  },
+  "22433432": {
+   "g": "4284286|palau de arts reina sofia",
+   "i": "2027-04-08T19:30:00+02:00",
+   "n": "Lela Soto",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/lela-soto-palau-de-les-arts-reina-sofia-22433432/"
+  },
+  "22433433": {
+   "g": "4284287|palau de arts reina sofia",
+   "i": "2027-04-16T19:30:00+02:00",
+   "n": "Estela - Alba Castillo",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/estela-alba-castillo-palau-de-les-arts-reina-sofia-22433433/"
+  },
+  "22433434": {
+   "g": "4284287|palau de arts reina sofia",
+   "i": "2027-04-17T19:00:00+02:00",
+   "n": "Estela - Alba Castillo",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/estela-alba-castillo-palau-de-les-arts-reina-sofia-22433434/"
+  },
+  "22433435": {
+   "g": "4284288|palau de arts reina sofia",
+   "i": "2027-04-17T19:00:00+02:00",
+   "n": "Il Giardino Armonico - Il Trionfo del Tempo e del Disinganno",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/il-giardino-armonico-il-trionfo-del-tempo-e-del-disinganno-palau-de-les-arts-reina-sofia-22433435/"
+  },
+  "22433436": {
+   "g": "4284289|palau de arts reina sofia",
+   "i": "2027-04-22T19:30:00+02:00",
+   "n": "Bruno de Sá & Harmonia del Parnàs",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/bruno-de-sa-harmonia-del-parnas-palau-de-les-arts-reina-sofia-22433436/"
+  },
+  "22433437": {
+   "g": "4284290|palau de arts reina sofia",
+   "i": "2027-05-07T19:30:00+02:00",
+   "n": "La Mort i La Primavera - La Veronal",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-mort-i-la-primavera-la-veronal-palau-de-les-arts-reina-sofia-22433437/"
+  },
+  "22433438": {
+   "g": "4284290|palau de arts reina sofia",
+   "i": "2027-05-08T19:00:00+02:00",
+   "n": "La Mort i La Primavera - La Veronal",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-mort-i-la-primavera-la-veronal-palau-de-les-arts-reina-sofia-22433438/"
+  },
+  "22433439": {
+   "g": "4284282|palau de arts reina sofia",
+   "i": "2027-05-09T12:00:00+02:00",
+   "n": "Matins a les Arts",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/matins-a-les-arts-palau-de-les-arts-reina-sofia-22433439/"
+  },
+  "22433440": {
+   "g": "4284291|palau de arts reina sofia",
+   "i": "2027-05-13T19:30:00+02:00",
+   "n": "Chano Domínguez & Antonio Reyes",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/chano-dominguez-antonio-reyes-palau-de-les-arts-reina-sofia-22433440/"
+  },
+  "22433441": {
+   "g": "3508343|palau de arts reina sofia",
+   "i": "2027-05-28T19:30:00+02:00",
+   "n": "Norma - Compañía Antonio Ruz",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/norma-compania-antonio-ruz-palau-de-les-arts-reina-sofia-22433441/"
+  },
+  "22433442": {
+   "g": "4284282|palau de arts reina sofia",
+   "i": "2027-06-06T12:00:00+02:00",
+   "n": "Matins a les Arts",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/matins-a-les-arts-palau-de-les-arts-reina-sofia-22433442/"
+  },
+  "22433443": {
+   "g": "1997114|palau de arts reina sofia",
+   "i": "2027-06-24T19:30:00+02:00",
+   "n": "El Lago de Los Cisnes - Aalto Ballett de Essen",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/el-lago-de-los-cisnes-aalto-ballett-de-essen-palau-de-les-arts-reina-sofia-22433443/"
+  },
+  "22433444": {
+   "g": "1997114|palau de arts reina sofia",
+   "i": "2027-06-25T19:30:00+02:00",
+   "n": "El Lago de Los Cisnes - Aalto Ballett de Essen",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/el-lago-de-los-cisnes-aalto-ballett-de-essen-palau-de-les-arts-reina-sofia-22433444/"
+  },
+  "22433445": {
+   "g": "1997114|palau de arts reina sofia",
+   "i": "2027-06-26T19:00:00+02:00",
+   "n": "El Lago de Los Cisnes - Aalto Ballett de Essen",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/el-lago-de-los-cisnes-aalto-ballett-de-essen-palau-de-les-arts-reina-sofia-22433445/"
+  },
+  "22433446": {
+   "g": "1997114|palau de arts reina sofia",
+   "i": "2027-06-27T19:00:00+02:00",
+   "n": "El Lago de Los Cisnes - Aalto Ballett de Essen",
+   "r": "Palau de les Arts Reina Sofía · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/el-lago-de-los-cisnes-aalto-ballett-de-essen-palau-de-les-arts-reina-sofia-22433446/"
+  },
+  "22475881": {
+   "g": "4301161|16 toneladas",
+   "i": "2027-05-23T19:30:00+02:00",
+   "n": "Gira Ojo de Pez - Yoly Saa",
+   "r": "16 Toneladas · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/gira-ojo-de-pez-yoly-saa-16-toneladas-22475881/"
+  },
+  "22475941": {
+   "g": "4017375|bohemia",
+   "i": "2027-04-25T20:30:00+02:00",
+   "n": "Tabú - Dani Alés",
+   "r": "La Bohemia · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tabu-dani-ales-castellon-la-bohemia-22475941/"
+  },
+  "22486188": {
+   "g": "3291047|sala jerusalem",
+   "i": "2027-03-20T20:30:00+01:00",
+   "n": "Grex \"Si O Si\" Tour 2027",
+   "r": "Sala Jerusalem · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/grex-si-o-si-tour-2027-sala-jerusalem-22486188/"
+  },
+  "22492507": {
+   "g": "4304221|teatro olympia",
+   "i": "2027-04-19T19:00:00+02:00",
+   "n": "Un Mentes Expertas de Eduard Estivill",
+   "r": "Teatro Olympia · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/un-mentes-expertas-de-eduard-estivill-teatro-olympia-22492507/"
+  },
+  "22492513": {
+   "g": "3300674|teatro olympia",
+   "i": "2027-09-28T19:00:00+02:00",
+   "n": "Un Mentes Expertas de Emilio Duró",
+   "r": "Teatro Olympia · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/un-mentes-expertas-de-emilio-duro-teatro-olympia-22492513/"
+  },
+  "22492515": {
+   "g": "3562760|teatro olympia",
+   "i": "2027-10-25T19:00:00+02:00",
+   "n": "Un Mentes Expertas de Enrique Rojas",
+   "r": "Teatro Olympia · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/un-mentes-expertas-de-enrique-rojas-teatro-olympia-22492515/"
+  },
+  "22494336": {
+   "g": "4304558|real club nautico de castellon",
+   "i": "2027-07-30T22:00:00+02:00",
+   "n": "Los Secretos - SOM FESTIVAL",
+   "r": "Real Club Náutico de Castellón · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/los-secretos-som-festival-real-club-nautico-de-castellon-22494336/"
+  },
+  "22494337": {
+   "g": "4304560|real club nautico de castellon",
+   "i": "2027-08-01T22:00:00+02:00",
+   "n": "Alejandro Astola - SOM FESTIVAL",
+   "r": "Real Club Náutico de Castellón · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/alejandro-astola-som-festival-real-club-nautico-de-castellon-22494337/"
+  },
+  "22504998": {
+   "g": "4306003|radio city",
+   "i": "2027-04-02T22:00:00+02:00",
+   "n": "Chuchú Bermudas & Willie Deville",
+   "r": "Radio City · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/chuchu-bermudas-willie-deville-radio-city-22504998/"
+  },
+  "22507480": {
+   "g": "4306699|bohemia",
+   "i": "2027-04-23T20:30:00+02:00",
+   "n": "Mescalina #PopDisaster en Castellón",
+   "r": "La Bohemia · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/mescalina-popdisaster-la-bohemia-22507480/"
+  },
+  "22507481": {
+   "g": "4306699|sala moon valencia",
+   "i": "2027-05-28T21:00:00+02:00",
+   "n": "Mescalina #PopDisaster en Valencia",
+   "r": "Sala Moon Valencia · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/mescalina-popdisaster-sala-moon-valencia-22507481/"
+  },
+  "22513415": {
+   "g": "4307875|bar nuevo cuenca",
+   "i": "2026-12-19T19:00:00+01:00",
+   "n": "Perdiendo el juicio- Valencia",
+   "r": "Bar Nuevo Cuenca · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22513415/"
+  },
+  "22521154": {
+   "g": "4309664|bar mirlo",
+   "i": "2026-12-18T21:30:00+01:00",
+   "n": "CENA + SHOW - Monólogo y Magia",
+   "r": "Bar Mirlo · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/cena-show-monologo-y-magia-bar-mirlo-22521154/"
+  },
+  "22530195": {
+   "g": "4277289|discoteca enjoy",
+   "i": "2026-12-26T19:00:00+01:00",
+   "n": "Tropicana de Valencia",
+   "r": "Discoteca Enjoy · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/tropicana-de-valencia-discoteca-enjoy-22530195/"
+  },
+  "22531407": {
+   "g": "4249825|roig arena",
+   "i": "2027-05-28T20:30:00+02:00",
+   "n": "Ricardo Arjona",
+   "r": "Roig Arena · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/ricardo-arjona-gira-2027-lo-que-el-seco-no-dijo-roig-arena-22531407/"
+  }
+ }
+}
