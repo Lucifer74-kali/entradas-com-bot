@@ -1,0 +1,35 @@
+name: Reenviar aviso o resumen
+
+# - «reenviar»: vuelve a mandar a Telegram el aviso «NUEVO EVENTO» del próximo evento (sirve para probar EntradasCom
+#   en el móvil o en el PC).
+# - «estado»: lista de los próximos eventos de entradas.com en Castellón y Valencia.
+# - «prueba»: mensaje de prueba.
+on:
+  workflow_dispatch:
+    inputs:
+      tipo:
+        description: "reenviar (aviso NUEVO EVENTO), estado (lista) o prueba"
+        type: choice
+        options: [reenviar, estado, prueba]
+        default: reenviar
+
+jobs:
+  reenviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Enviar
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TIPO: ${{ github.event.inputs.tipo }}
+        run: |
+          case "$TIPO" in
+            estado) python entradascom_bot.py --status ;;
+            prueba) python entradascom_bot.py --test ;;
+            *) python entradascom_bot.py --reenviar ;;
+          esac

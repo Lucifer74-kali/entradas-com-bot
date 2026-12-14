@@ -1,0 +1,75 @@
+name: Compilar APK EntradasCom
+
+# Compila la app «EntradasCom» para Android y la publica en
+# https://github.com/Lucifer74-kali/entradas-com-bot/releases/download/apk/EntradasCom.apk
+on:
+  push:
+    branches: [main]
+    paths: ["android/**", "iconos/**", ".github/workflows/compilar-apk.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compilar-apk
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      # Siempre la misma clave de firma: así cada versión nueva se instala encima de la anterior.
+      - name: Recuperar la clave de firma
+        uses: actions/cache@v4
+        with:
+          path: ~/firma-ec
+          key: apk-firma-ec-v1
+
+      - name: Crear la clave de firma (solo la primera vez)
+        run: |
+          mkdir -p ~/firma-ec
+          if [ ! -f ~/firma-ec/entradascom.jks ]; then
+            openssl rand -hex 24 | tr -d '\n' > ~/firma-ec/pass
+            keytool -genkeypair -keystore ~/firma-ec/entradascom.jks -alias entradascom -keyalg RSA -keysize 2048 \
+              -validity 10000 -storepass "$(cat ~/firma-ec/pass)" -keypass "$(cat ~/firma-ec/pass)" \
+              -dname "CN=EntradasCom, O=Lucifer74, C=ES"
+          fi
+
+      # El icono (logotipo de entradas.com) se guarda como texto en iconos/logo512.png.b64 y se genera aquí.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Poner los iconos
+        run: |
+          pip install pillow
+          python iconos/generar.py android
+
+      - name: Compilar
+        run: |
+          export KEYSTORE_FILE="$HOME/firma-ec/entradascom.jks"
+          export KEYSTORE_PASSWORD="$(cat ~/firma-ec/pass)"
+          gradle -p android assembleRelease --no-daemon --stacktrace
+
+      - name: Publicar el APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk EntradasCom.apk
+          gh release view apk >/dev/null 2>&1 || gh release create apk --target "$GITHUB_SHA" \
+            --title "App EntradasCom (Android)" \
+            --notes "Eventos de entradas.com en Castellón y Valencia. Descarga EntradasCom.apk desde el móvil e instálala. Cada cambio en la app sustituye este archivo."
+          gh release upload apk EntradasCom.apk --clobber

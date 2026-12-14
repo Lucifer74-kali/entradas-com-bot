@@ -1,0 +1,402 @@
+# Municipios de las provincias de Castellón (12) y Valencia (46). Fuente: INE, vía codeforspain/ds-organizacion-administrativa
+12;Albocàsser
+12;Alcalà de Xivert
+12;Alcora, l'
+12;Alcudia de Veo
+12;Alfondeguilla
+12;Algimia de Almonacid
+12;Almassora
+12;Almedíjar
+12;Almenara
+12;Alqueries, les/Alquerías del Niño Perdido
+12;Altura
+12;Arañuel
+12;Ares del Maestrat
+12;Argelita
+12;Artana
+12;Atzeneta del Maestrat
+12;Ayódar
+12;Azuébar
+12;Aín
+12;Barracas
+12;Bejís
+12;Benafer
+12;Benafigos
+12;Benassal
+12;Benicarló
+12;Benicàssim/Benicasim
+12;Benlloc
+12;Betxí
+12;Borriana/Burriana
+12;Borriol
+12;Cabanes
+12;Canet lo Roig
+12;Castell de Cabres
+12;Castellfort
+12;Castellnovo
+12;Castelló de la Plana/Castellón de la Plana
+12;Castillo de Villamalefa
+12;Catí
+12;Caudiel
+12;Cervera del Maestre
+12;Chilches/Xilxes
+12;Chóvar
+12;Cinctorres
+12;Cirat
+12;Cortes de Arenoso
+12;Costur
+12;Coves de Vinromà, les
+12;Culla
+12;Càlig
+12;Eslida
+12;Espadilla
+12;Fanzara
+12;Figueroles
+12;Forcall
+12;Fuente la Reina
+12;Fuentes de Ayódar
+12;Gaibiel
+12;Geldo
+12;Herbers
+12;Higueras
+12;Jana, la
+12;Jérica
+12;Llosa, la
+12;Llucena/Lucena del Cid
+12;Ludiente
+12;Mata de Morella, la
+12;Matet
+12;Moncofa
+12;Montanejos
+12;Montán
+12;Morella
+12;Navajas
+12;Nules
+12;Olocau del Rey
+12;Onda
+12;Orpesa/Oropesa del Mar
+12;Palanques
+12;Pavías
+12;Peníscola/Peñíscola
+12;Pina de Montalgrao
+12;Pobla Tornesa, la
+12;Pobla de Benifassà, la
+12;Portell de Morella
+12;Puebla de Arenoso
+12;Ribesalbes
+12;Rossell
+12;Sacañet
+12;Salzadella, la
+12;San Rafael del Río
+12;Sant Joan de Moró
+12;Sant Jordi/San Jorge
+12;Sant Mateu
+12;Santa Magdalena de Pulpis
+12;Segorbe
+12;Serratella, la
+12;Sierra Engarcerán
+12;Soneja
+12;Sot de Ferrer
+12;Suera/Sueras
+12;Tales
+12;Teresa
+12;Todolella
+12;Toga
+12;Toro, El
+12;Torralba del Pinar
+12;Torre d'en Besora, la
+12;Torre d'en Doménec, la
+12;Torreblanca
+12;Torrechiva
+12;Torás
+12;Traiguera
+12;Tírig
+12;Useres, les/Useras
+12;Vall d'Alba
+12;Vall d'Uixó, la
+12;Vall de Almonacid
+12;Vallat
+12;Vallibona
+12;Vila-real
+12;Vilafamés
+12;Vilafranca/Villafranca del Cid
+12;Vilanova d'Alcolea
+12;Vilar de Canes
+12;Vilavella, la
+12;Villahermosa del Río
+12;Villamalur
+12;Villanueva de Viver
+12;Villores
+12;Vinaròs
+12;Vistabella del Maestrat
+12;Viver
+12;Xert
+12;Xodos/Chodos
+12;Zorita del Maestrazgo
+12;Zucaina
+46;Ademuz
+46;Ador
+46;Agullent
+46;Aielo de Malferit
+46;Aielo de Rugat
+46;Alaquàs
+46;Albaida
+46;Albal
+46;Albalat de la Ribera
+46;Albalat dels Sorells
+46;Albalat dels Tarongers
+46;Alberic
+46;Alborache
+46;Alboraia/Alboraya
+46;Albuixech
+46;Alcublas
+46;Alcàntera de Xúquer
+46;Alcàsser
+46;Alcúdia de Crespins, l'
+46;Alcúdia, l'
+46;Aldaia
+46;Alfafar
+46;Alfara de la Baronia
+46;Alfara del Patriarca
+46;Alfarb
+46;Alfarrasí
+46;Alfauir
+46;Algar de Palància
+46;Algemesí
+46;Alginet
+46;Algímia d'Alfara
+46;Almiserà
+46;Almoines
+46;Almussafes
+46;Almàssera
+46;Alpuente
+46;Alqueria de la Comtessa, l'
+46;Alzira
+46;Andilla
+46;Anna
+46;Antella
+46;Aras de los Olmos
+46;Atzeneta d'Albaida
+46;Ayora
+46;Barx
+46;Barxeta
+46;Bellreguard
+46;Bellús
+46;Benaguasil
+46;Benagéber
+46;Benavites
+46;Beneixida
+46;Benetússer
+46;Beniarjó
+46;Beniatjar
+46;Benicolet
+46;Benicull de Xúquer
+46;Benifairó de la Valldigna
+46;Benifairó de les Valls
+46;Benifaió
+46;Beniflá
+46;Benigànim
+46;Benimodo
+46;Benimuslem
+46;Beniparrell
+46;Benirredrà
+46;Benissanó
+46;Benissoda
+46;Benissuera
+46;Bicorp
+46;Bocairent
+46;Bolbaite
+46;Bonrepòs i Mirambell
+46;Bufali
+46;Bugarra
+46;Burjassot
+46;Buñol
+46;Bèlgida
+46;Bétera
+46;Calles
+46;Camporrobles
+46;Canals
+46;Canet d'En Berenguer
+46;Carcaixent
+46;Carlet
+46;Carrícola
+46;Casas Altas
+46;Casas Bajas
+46;Casinos
+46;Castellonet de la Conquesta
+46;Castelló
+46;Castelló de Rugat
+46;Castielfabib
+46;Catadau
+46;Catarroja
+46;Caudete de las Fuentes
+46;Cerdà
+46;Chella
+46;Chelva
+46;Chera
+46;Cheste
+46;Chiva
+46;Chulilla
+46;Cofrentes
+46;Corbera
+46;Cortes de Pallás
+46;Cotes
+46;Cullera
+46;Càrcer
+46;Daimús
+46;Domeño
+46;Dos Aguas
+46;Eliana, l'
+46;Emperador
+46;Enguera
+46;Estivella
+46;Estubeny
+46;Faura
+46;Favara
+46;Foios
+46;Font d'en Carròs, la
+46;Font de la Figuera, la
+46;Fontanars dels Alforins
+46;Fortaleny
+46;Fuenterrobles
+46;Gandia
+46;Gavarda
+46;Genovés, el
+46;Gestalgar
+46;Gilet
+46;Godella
+46;Godelleta
+46;Granja de la Costera, la
+46;Guadassuar
+46;Guadasséquies
+46;Guardamar de la Safor
+46;Gátova
+46;Higueruelas
+46;Jalance
+46;Jarafuel
+46;Llanera de Ranes
+46;Llaurí
+46;Llocnou d'En Fenollet
+46;Llocnou de Sant Jeroni
+46;Llocnou de la Corona
+46;Llombai
+46;Llosa de Ranes, la
+46;Llutxent
+46;Llíria
+46;Loriguilla
+46;Losa del Obispo
+46;Macastre
+46;Manises
+46;Manuel
+46;Marines
+46;Massalavés
+46;Massalfassar
+46;Massamagrell
+46;Massanassa
+46;Meliana
+46;Millares
+46;Miramar
+46;Mislata
+46;Moixent/Mogente
+46;Montaverner
+46;Montcada/Moncada
+46;Montesa
+46;Montitxelvo/Montichelvo
+46;Montroi/Montroy
+46;Montserrat
+46;Museros
+46;Navarrés
+46;Novetlè
+46;Nàquera/Náquera
+46;Oliva
+46;Olleria, l'
+46;Olocau
+46;Ontinyent
+46;Otos
+46;Paiporta
+46;Palma de Gandía
+46;Palmera
+46;Palomar, el
+46;Paterna
+46;Pedralba
+46;Petrés
+46;Picanya
+46;Picassent
+46;Piles
+46;Pinet
+46;Pobla Llarga, la
+46;Pobla de Farnals, la
+46;Pobla de Vallbona, la
+46;Pobla del Duc, la
+46;Polinyà de Xúquer
+46;Potries
+46;Puebla de San Miguel
+46;Puig de Santa Maria, el
+46;Puçol
+46;Quart de Poblet
+46;Quart de les Valls
+46;Quartell
+46;Quatretonda
+46;Quesa
+46;Rafelbunyol
+46;Rafelcofer
+46;Rafelguaraf
+46;Real
+46;Real de Gandia, el
+46;Requena
+46;Riba-roja de Túria
+46;Riola
+46;Rocafort
+46;Rotglà i Corberà
+46;Rugat
+46;Ráfol de Salem
+46;Ròtova
+46;Sagunt/Sagunto
+46;Salem
+46;San Antonio de Benagéber
+46;Sant Joanet
+46;Sedaví
+46;Segart
+46;Sellent
+46;Sempere
+46;Senyera
+46;Serra
+46;Siete Aguas
+46;Silla
+46;Simat de la Valldigna
+46;Sinarcas
+46;Sollana
+46;Sot de Chera
+46;Sueca
+46;Sumacàrcer
+46;Tavernes Blanques
+46;Tavernes de la Valldigna
+46;Teresa de Cofrentes
+46;Terrateig
+46;Titaguas
+46;Torrebaja
+46;Torrella
+46;Torrent
+46;Torres Torres
+46;Tous
+46;Turís
+46;Tuéjar
+46;Utiel
+46;Vallada
+46;Vallanca
+46;Vallés
+46;València
+46;Venta del Moro
+46;Vilallonga/Villalonga
+46;Vilamarxant
+46;Villar del Arzobispo
+46;Villargordo del Cabriel
+46;Vinalesa
+46;Xeraco
+46;Xeresa
+46;Xirivella
+46;Xàtiva
+46;Yesa, La
+46;Yátova
+46;Zarra
+46;Énova, l'

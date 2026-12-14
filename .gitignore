@@ -1,0 +1,11 @@
+__pycache__/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/res/mipmap-*dpi/
+windows/EntradasCom/bin/
+windows/EntradasCom/obj/
+windows/EntradasCom/EntradasCom.ico
+*.jks
+.env

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono pequeño de las notificaciones (una entrada con una estrella). El de la app es el logotipo de entradas.com (mipmap/ic_launcher). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Fondo -->
+    <path android:fillColor="#1F2767"
+        android:pathData="M54,4a50,50 0,1 1,0 100a50,50 0,1 1,0 -100z" />
+    <!-- Entrada con muescas laterales -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M21,34h66v13.5a6.5,6.5 0,0 0,0 13v13.5h-66v-13.5a6.5,6.5 0,0 0,0 -13z" />
+    <!-- Línea de corte -->
+    <path android:strokeColor="#1F2767" android:strokeWidth="1.6" android:fillColor="#00000000"
+        android:pathData="M35,38v4M35,46v4M35,54v4M35,62v4M35,70v2" />
+    <!-- Estrella de cuatro puntas -->
+    <path android:fillColor="#FFC629"
+        android:pathData="M60,40c1,7 3,11 10,14c-7,3 -9,7 -10,14c-1,-7 -3,-11 -10,-14c7,-3 9,-7 10,-14z" />
+</vector>
