@@ -566,6 +566,7 @@
   "2110202|palau de arts reina sofia",
   "2508335|palau de arts reina sofia",
   "3102349|magic museum by yunke",
+  "3225873|sala moon valencia",
   "3291047|sala jerusalem",
   "3300674|teatro olympia",
   "3508343|palau de arts reina sofia",
@@ -2756,5 +2757,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/ricardo-arjona-gira-2027-lo-que-el-seco-no-dijo-roig-arena-22531407/"
   }
- }
+ },
+ "lista_pend": "9529858b2bdd"
 }
