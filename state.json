@@ -1941,14 +1941,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286948/"
   },
-  "22286949": {
-   "g": "4263759|carpa circo rebelde de navidad",
-   "i": "2026-12-20T18:00:00+01:00",
-   "n": "Circo Rebelde de Navidad",
-   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286949/"
-  },
   "22286972": {
    "g": "4263759|carpa circo rebelde de navidad",
    "i": "2027-01-03T12:00:00+01:00",
@@ -2776,7 +2768,7 @@
   "22536767": {
    "g": "4307875|bar nuevo cuenca",
    "i": "2027-01-09T19:00:00+01:00",
-   "n": "Perdiendo el juicio- Valencia",
+   "n": "Perdiendo el juicio - Valencia",
    "r": "Bar Nuevo Cuenca · Valencia",
    "s": "Available",
    "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22536767/"
@@ -2788,7 +2780,38 @@
    "r": "Sala Moon Valencia · Valencia",
    "s": "Available",
    "u": "https://www.entradas.com/event/muchachito-bombo-infierno-sala-moon-valencia-22537799/"
+  },
+  "22542109": {
+   "g": "4307875|bar nuevo cuenca",
+   "i": "2027-01-16T19:00:00+01:00",
+   "n": "Perdiendo el juicio - Valencia",
+   "r": "Bar Nuevo Cuenca · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22542109/"
+  },
+  "22542111": {
+   "g": "4307875|bar nuevo cuenca",
+   "i": "2027-01-22T19:00:00+01:00",
+   "n": "Perdiendo el juicio - Valencia",
+   "r": "Bar Nuevo Cuenca · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22542111/"
+  },
+  "22542112": {
+   "g": "4307875|bar nuevo cuenca",
+   "i": "2027-02-13T19:00:00+01:00",
+   "n": "Perdiendo el juicio - Valencia",
+   "r": "Bar Nuevo Cuenca · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22542112/"
+  },
+  "22542113": {
+   "g": "4307875|bar nuevo cuenca",
+   "i": "2027-02-06T19:00:00+01:00",
+   "n": "Perdiendo el juicio - Valencia",
+   "r": "Bar Nuevo Cuenca · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22542113/"
   }
- },
- "lista_pend": "abfc0baabd20"
+ }
 }
