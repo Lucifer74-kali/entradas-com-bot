@@ -2190,14 +2190,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/vega-sala-jerusalem-22338021/"
   },
-  "22391890": {
-   "g": "4249790|roig arena",
-   "i": "2026-12-16T20:30:00+01:00",
-   "n": "Raya Real - Concierto de navidad en Valencia",
-   "r": "Roig Arena · Valencia",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/raya-real-con-alegria-roig-arena-22391890/"
-  },
   "22392964": {
    "g": "3690098|loco club",
    "i": "2027-04-25T20:15:00+02:00",
@@ -2213,14 +2205,6 @@
    "r": "Peter Rock Club · Valencia",
    "s": "Available",
    "u": "https://www.entradas.com/event/poetas-puestos-peter-rock-club-22427473/"
-  },
-  "22433388": {
-   "g": "2508335|palau de arts reina sofia",
-   "i": "2026-12-16T18:30:00+01:00",
-   "n": "Lohengrin",
-   "r": "Palau de les Arts Reina Sofía · Valencia",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/lohengrin-palau-de-les-arts-reina-sofia-22433388/"
   },
   "22433389": {
    "g": "2508335|palau de arts reina sofia",
@@ -2766,6 +2750,14 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/ricardo-arjona-gira-2027-lo-que-el-seco-no-dijo-roig-arena-22531407/"
   },
+  "22532010": {
+   "g": "4312538|palau alameda",
+   "i": "2027-05-16T20:30:00+02:00",
+   "n": "Claudia Arenas Valencia 2027",
+   "r": "Palau Alameda · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/claudia-arenas-tour-espana-2027-palau-alameda-22532010/"
+  },
   "22536767": {
    "g": "4307875|bar nuevo cuenca",
    "i": "2027-01-09T19:00:00+01:00",
@@ -2814,6 +2806,5 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22542113/"
   }
- },
- "lista_pend": "5d7eb26599ef"
+ }
 }
