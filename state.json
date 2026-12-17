@@ -656,7 +656,8 @@
   "4306699|bohemia",
   "4306699|sala moon valencia",
   "4307875|bar nuevo cuenca",
-  "4309664|bar mirlo"
+  "4309664|bar mirlo",
+  "4312538|palau alameda"
  ],
  "heartbeat": "2026-12-14T22:06:13.148461+00:00",
  "initialized": true,
@@ -2813,5 +2814,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22542113/"
   }
- }
+ },
+ "lista_pend": "5d7eb26599ef"
 }
