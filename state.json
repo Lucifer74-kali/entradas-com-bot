@@ -652,6 +652,7 @@
   "4284290|palau de arts reina sofia",
   "4284291|palau de arts reina sofia",
   "4293130|peter rock club",
+  "4293130|sala moon valencia",
   "4301161|16 toneladas",
   "4304221|teatro olympia",
   "4304558|real club nautico de castellon",
@@ -2802,5 +2803,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22542113/"
   }
- }
+ },
+ "lista_pend": "8ae8494b1308"
 }
