@@ -2202,14 +2202,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/zetazen-loco-club-22392964/"
   },
-  "22427473": {
-   "g": "4293130|peter rock club",
-   "i": "2027-02-05T21:30:00+01:00",
-   "n": "Poetas Puestos + Els Cigüenyos",
-   "r": "Peter Rock Club · Valencia",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/poetas-puestos-peter-rock-club-22427473/"
-  },
   "22433389": {
    "g": "2508335|palau de arts reina sofia",
    "i": "2026-12-19T18:30:00+01:00",
@@ -2810,6 +2802,5 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22542113/"
   }
- },
- "lista_pend": "7dddfc7edfb9"
+ }
 }
