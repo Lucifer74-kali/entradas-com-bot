@@ -936,22 +936,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/los-invaders-sala-terra-22066047/"
   },
-  "22078493": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-18T18:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078493/"
-  },
-  "22078494": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-19T12:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078494/"
-  },
   "22078495": {
    "g": "3102349|magic museum by yunke",
    "i": "2026-12-19T16:00:00+01:00",
@@ -1143,14 +1127,6 @@
    "r": "Restaurante Jardines La Cartuja · Valencia",
    "s": "Available",
    "u": "https://www.entradas.com/event/la-cena-criminal-restaurante-jardines-la-cartuja-22149172/"
-  },
-  "22150524": {
-   "g": "3993702|teatro carolina",
-   "i": "2026-12-18T20:00:00+01:00",
-   "n": "El Barco Volador",
-   "r": "Teatro Carolina · Valencia",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/el-barco-volador-teatro-carolina-22150524/"
   },
   "22159951": {
    "g": "4248371|sala jerusalem",
@@ -2224,14 +2200,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/lohengrin-palau-de-les-arts-reina-sofia-22433390/"
   },
-  "22433392": {
-   "g": "3668343|palau de arts reina sofia",
-   "i": "2026-12-18T19:30:00+01:00",
-   "n": "OCV - Antonello Manacorda",
-   "r": "Palau de les Arts Reina Sofía · Valencia",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/ocv-antonello-manacorda-palau-de-les-arts-reina-sofia-22433392/"
-  },
   "22433393": {
    "g": "2110202|palau de arts reina sofia",
    "i": "2027-01-21T19:30:00+01:00",
@@ -2728,14 +2696,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22513415/"
   },
-  "22521154": {
-   "g": "4309664|bar mirlo",
-   "i": "2026-12-18T21:30:00+01:00",
-   "n": "CENA + SHOW - Monólogo y Magia",
-   "r": "Bar Mirlo · Valencia",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/cena-show-monologo-y-magia-bar-mirlo-22521154/"
-  },
   "22530195": {
    "g": "4277289|discoteca enjoy",
    "i": "2026-12-26T19:00:00+01:00",
@@ -2815,7 +2775,14 @@
    "r": "Sala Moon Valencia · Valencia",
    "s": "Available",
    "u": "https://www.entradas.com/event/poetas-puestos-sala-moon-valencia-22557058/"
+  },
+  "22559853": {
+   "g": "3990220|teatro carolina",
+   "i": "2027-02-26T20:45:00+01:00",
+   "n": "Pop y Muerte - Live Show - Kiko Amat y Benja Villegas",
+   "r": "Teatro Carolina · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/pop-y-muerte-live-show-valencia-teatro-carolina-22559853/"
   }
- },
- "lista_pend": "cd328a82e789"
+ }
 }
