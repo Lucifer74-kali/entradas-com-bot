@@ -607,6 +607,7 @@
   "3956454|bohemia",
   "3956454|sala moon valencia",
   "3979328|sala terra",
+  "3990220|teatro carolina",
   "3993702|teatro carolina",
   "3997637|sala terra",
   "4000431|sala jerusalem",
@@ -2815,5 +2816,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/poetas-puestos-sala-moon-valencia-22557058/"
   }
- }
+ },
+ "lista_pend": "cd328a82e789"
 }
