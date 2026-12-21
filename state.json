@@ -23,6 +23,10 @@
    "p": "25",
    "ts": "2026-12-14T22:06:13.148461+00:00"
   },
+  "Aldaia": {
+   "p": "46",
+   "ts": "2026-12-21T18:38:49.686247+00:00"
+  },
   "Aldea del FRESNO": {
    "p": "28",
    "ts": "2026-12-14T22:06:13.148461+00:00"
@@ -584,7 +588,7 @@
    "ts": "2026-12-14T22:06:13.148461+00:00"
   }
  },
- "ciudades_ts": "2026-12-21T12:48:01.437922+00:00",
+ "ciudades_ts": "2026-12-21T18:38:49.686247+00:00",
  "eventos": [
   "1428792|palau de arts reina sofia",
   "1486255|loco club",
@@ -670,7 +674,8 @@
   "4306699|sala moon valencia",
   "4307875|bar nuevo cuenca",
   "4309664|bar mirlo",
-  "4312538|palau alameda"
+  "4312538|palau alameda",
+  "4318837|cinesa bonaire"
  ],
  "heartbeat": "2026-12-14T22:06:13.148461+00:00",
  "initialized": true,
@@ -2787,5 +2792,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/pop-y-muerte-live-show-valencia-teatro-carolina-22559853/"
   }
- }
+ },
+ "lista_pend": "d6d09281254b"
 }
