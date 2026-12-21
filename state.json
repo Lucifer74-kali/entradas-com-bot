@@ -808,14 +808,6 @@
    "s": "Cancelled",
    "u": "https://www.entradas.com/event/hamblet-en-el-espejo-el-patio-de-butacas-el-patio-de-butacas-21740125/"
   },
-  "21877371": {
-   "g": "4183620|asociacion cultural protectora",
-   "i": "2026-12-19T19:00:00+01:00",
-   "n": "Hamblet en el Espejo",
-   "r": "Asociación cultural La Protectora · Valencia",
-   "s": "Cancelled",
-   "u": "https://www.entradas.com/event/hamblet-en-el-espejo-asociacion-cultural-la-protectora-asociacion-cultural-la-protectora-21877371/"
-  },
   "21877426": {
    "g": "4167753|patio de butacas",
    "i": "2027-01-23T19:00:00+01:00",
@@ -943,54 +935,6 @@
    "r": "Sala Terra · Castellón de la Plana",
    "s": "Available",
    "u": "https://www.entradas.com/event/los-invaders-sala-terra-22066047/"
-  },
-  "22078495": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-19T16:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078495/"
-  },
-  "22078496": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-19T18:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078496/"
-  },
-  "22078497": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-19T20:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078497/"
-  },
-  "22078498": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-20T12:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078498/"
-  },
-  "22078499": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-20T16:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078499/"
-  },
-  "22078500": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-20T18:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078500/"
   },
   "22078501": {
    "g": "3102349|magic museum by yunke",
@@ -2192,14 +2136,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/zetazen-loco-club-22392964/"
   },
-  "22433389": {
-   "g": "2508335|palau de arts reina sofia",
-   "i": "2026-12-19T18:30:00+01:00",
-   "n": "Lohengrin",
-   "r": "Palau de les Arts Reina Sofía · Valencia",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/lohengrin-palau-de-les-arts-reina-sofia-22433389/"
-  },
   "22433390": {
    "g": "2508335|palau de arts reina sofia",
    "i": "2026-12-22T18:30:00+01:00",
@@ -2696,14 +2632,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/mescalina-popdisaster-sala-moon-valencia-22507481/"
   },
-  "22513415": {
-   "g": "4307875|bar nuevo cuenca",
-   "i": "2026-12-19T19:00:00+01:00",
-   "n": "Perdiendo el juicio- Valencia",
-   "r": "Bar Nuevo Cuenca · Valencia",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/perdiendo-el-juicio-show-de-comedia-valencia-bar-nuevo-cuenca-22513415/"
-  },
   "22530195": {
    "g": "4277289|discoteca enjoy",
    "i": "2026-12-26T19:00:00+01:00",
@@ -2791,7 +2719,14 @@
    "r": "Teatro Carolina · Valencia",
    "s": "Available",
    "u": "https://www.entradas.com/event/pop-y-muerte-live-show-valencia-teatro-carolina-22559853/"
+  },
+  "22562782": {
+   "g": "4318837|cinesa bonaire",
+   "i": "2027-03-12T19:30:00+01:00",
+   "n": "Recalculando",
+   "r": "Cinesa Bonaire · Aldaia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/recalculando-aldaia-cinesa-bonaire-22562782/"
   }
- },
- "lista_pend": "d6d09281254b"
+ }
 }
