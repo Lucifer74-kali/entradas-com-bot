@@ -966,22 +966,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/los-invaders-sala-terra-22066047/"
   },
-  "22078501": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-21T18:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078501/"
-  },
-  "22078502": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-21T20:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078502/"
-  },
   "22078503": {
    "g": "3102349|magic museum by yunke",
    "i": "2026-12-22T18:00:00+01:00",
@@ -2757,7 +2741,22 @@
    "r": "Cinesa Bonaire · Aldaia",
    "s": "Available",
    "u": "https://www.entradas.com/event/recalculando-aldaia-cinesa-bonaire-22562782/"
+  },
+  "22566950": {
+   "g": "4320411|recinte desdeveniments marina nord",
+   "i": "2027-09-24T17:30:00+02:00",
+   "n": "Visor Fest 2027",
+   "r": "Recinte desdeveniments Marina Nord · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/visor-fest-2027-recinte-desdeveniments-marina-nord-22566950/"
+  },
+  "22570896": {
+   "g": "4320513|sala jerusalem",
+   "i": "2027-04-08T21:00:00+02:00",
+   "n": "Diego Martín",
+   "r": "Sala Jerusalem · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/diego-martin-sala-jerusalem-22570896/"
   }
- },
- "lista_pend": "ac6ee7c6dde7"
+ }
 }
