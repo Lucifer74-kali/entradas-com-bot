@@ -703,7 +703,9 @@
   "4307875|bar nuevo cuenca",
   "4309664|bar mirlo",
   "4312538|palau alameda",
-  "4318837|cinesa bonaire"
+  "4318837|cinesa bonaire",
+  "4320411|recinte desdeveniments marina nord",
+  "4320513|sala jerusalem"
  ],
  "heartbeat": "2026-12-21T22:06:50.367672+00:00",
  "initialized": true,
@@ -2756,5 +2758,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/recalculando-aldaia-cinesa-bonaire-22562782/"
   }
- }
+ },
+ "lista_pend": "ac6ee7c6dde7"
 }
