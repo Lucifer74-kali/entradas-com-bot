@@ -971,22 +971,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/los-invaders-sala-terra-22066047/"
   },
-  "22078503": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-22T18:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078503/"
-  },
-  "22078504": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-22T20:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078504/"
-  },
   "22078505": {
    "g": "3102349|magic museum by yunke",
    "i": "2026-12-23T18:00:00+01:00",
@@ -1859,14 +1843,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286941/"
   },
-  "22286943": {
-   "g": "4263759|carpa circo rebelde de navidad",
-   "i": "2026-12-22T19:00:00+01:00",
-   "n": "Circo Rebelde de Navidad",
-   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286943/"
-  },
   "22286944": {
    "g": "4263759|carpa circo rebelde de navidad",
    "i": "2026-12-31T12:00:00+01:00",
@@ -2154,14 +2130,6 @@
    "r": "Loco Club · Valencia",
    "s": "Available",
    "u": "https://www.entradas.com/event/zetazen-loco-club-22392964/"
-  },
-  "22433390": {
-   "g": "2508335|palau de arts reina sofia",
-   "i": "2026-12-22T18:30:00+01:00",
-   "n": "Lohengrin",
-   "r": "Palau de les Arts Reina Sofía · Valencia",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/lohengrin-palau-de-les-arts-reina-sofia-22433390/"
   },
   "22433393": {
    "g": "2110202|palau de arts reina sofia",
@@ -2747,6 +2715,14 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/recalculando-aldaia-cinesa-bonaire-22562782/"
   },
+  "22563362": {
+   "g": "4319578|real club nautico de castellon",
+   "i": "2027-07-24T22:00:00+02:00",
+   "n": "Carlos Ares - SOM FESTIVAL",
+   "r": "Real Club Náutico de Castellón · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/carlos-ares-som-festival-real-club-nautico-de-castellon-22563362/"
+  },
   "22566950": {
    "g": "4320411|recinte desdeveniments marina nord",
    "i": "2027-09-24T17:30:00+02:00",
@@ -2763,6 +2739,5 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/diego-martin-sala-jerusalem-22570896/"
   }
- },
- "lista_pend": "ef7479a9636f"
+ }
 }
