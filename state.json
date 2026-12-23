@@ -2743,6 +2743,14 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/diego-martin-sala-jerusalem-22570896/"
   },
+  "22582418": {
+   "g": "3673542|restaurante jardines cartuja",
+   "i": "2027-12-09T20:00:00+01:00",
+   "n": "La Cena Criminal",
+   "r": "Restaurante Jardines La Cartuja · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-cena-criminal-restaurante-jardines-la-cartuja-22582418/"
+  },
   "22582483": {
    "g": "3673542|bodega besalduch valls bellmunt",
    "i": "2027-11-27T20:00:00+01:00",
@@ -2750,7 +2758,22 @@
    "r": "Bodega Besalduch Valls & Bellmunt · Castellón de la Plana",
    "s": "Available",
    "u": "https://www.entradas.com/event/la-cena-criminal-bodega-besalduch-valls-bellmunt-22582483/"
+  },
+  "22582524": {
+   "g": "3673542|bodega besalduch valls bellmunt",
+   "i": "2028-03-18T20:00:00+01:00",
+   "n": "La Cena Criminal",
+   "r": "Bodega Besalduch Valls & Bellmunt · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-cena-criminal-bodega-besalduch-valls-bellmunt-22582524/"
+  },
+  "22582525": {
+   "g": "3673542|bodega besalduch valls bellmunt",
+   "i": "2028-01-15T20:00:00+01:00",
+   "n": "La Cena Criminal",
+   "r": "Bodega Besalduch Valls & Bellmunt · Castellón de la Plana",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/la-cena-criminal-bodega-besalduch-valls-bellmunt-22582525/"
   }
- },
- "lista_pend": "a37798758346"
+ }
 }
