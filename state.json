@@ -708,6 +708,7 @@
   "4309664|bar mirlo",
   "4312538|palau alameda",
   "4318837|cinesa bonaire",
+  "4319578|real club nautico de castellon",
   "4320411|recinte desdeveniments marina nord",
   "4320513|sala jerusalem"
  ],
@@ -2762,5 +2763,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/diego-martin-sala-jerusalem-22570896/"
   }
- }
+ },
+ "lista_pend": "ef7479a9636f"
 }
