@@ -987,22 +987,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/los-invaders-sala-terra-22066047/"
   },
-  "22078505": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-23T18:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078505/"
-  },
-  "22078506": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-23T20:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078506/"
-  },
   "22078507": {
    "g": "3102349|magic museum by yunke",
    "i": "2026-12-26T12:00:00+01:00",
@@ -1835,14 +1819,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286938/"
   },
-  "22286939": {
-   "g": "4263759|carpa circo rebelde de navidad",
-   "i": "2026-12-23T19:00:00+01:00",
-   "n": "Circo Rebelde de Navidad",
-   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286939/"
-  },
   "22286940": {
    "g": "4263759|carpa circo rebelde de navidad",
    "i": "2026-12-26T19:30:00+01:00",
@@ -1866,14 +1842,6 @@
    "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
    "s": "Available",
    "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286944/"
-  },
-  "22286946": {
-   "g": "4263759|carpa circo rebelde de navidad",
-   "i": "2026-12-24T12:00:00+01:00",
-   "n": "Circo Rebelde de Navidad",
-   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286946/"
   },
   "22286947": {
    "g": "4263759|carpa circo rebelde de navidad",
@@ -2787,6 +2755,5 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/la-cena-criminal-bodega-besalduch-valls-bellmunt-22582525/"
   }
- },
- "lista_pend": "5c866e6a71ba"
+ }
 }
