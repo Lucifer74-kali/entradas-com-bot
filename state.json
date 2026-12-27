@@ -636,7 +636,7 @@
    "ts": "2026-12-14T22:06:13.148461+00:00"
   }
  },
- "ciudades_ts": "2026-12-27T19:53:53.227322+00:00",
+ "ciudades_ts": "2026-12-27T20:23:54.471047+00:00",
  "eventos": [
   "1428792|palau de arts reina sofia",
   "1486255|loco club",
@@ -987,38 +987,6 @@
    "r": "Sala Terra · Castellón de la Plana",
    "s": "Available",
    "u": "https://www.entradas.com/event/los-invaders-sala-terra-22066047/"
-  },
-  "22078507": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-26T12:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078507/"
-  },
-  "22078508": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-26T16:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078508/"
-  },
-  "22078509": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-26T17:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078509/"
-  },
-  "22078510": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-27T12:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078510/"
   },
   "22078511": {
    "g": "3102349|magic museum by yunke",
@@ -1820,22 +1788,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286938/"
   },
-  "22286940": {
-   "g": "4263759|carpa circo rebelde de navidad",
-   "i": "2026-12-26T19:30:00+01:00",
-   "n": "Circo Rebelde de Navidad",
-   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286940/"
-  },
-  "22286941": {
-   "g": "4263759|carpa circo rebelde de navidad",
-   "i": "2026-12-25T19:00:00+01:00",
-   "n": "Circo Rebelde de Navidad",
-   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286941/"
-  },
   "22286944": {
    "g": "4263759|carpa circo rebelde de navidad",
    "i": "2026-12-31T12:00:00+01:00",
@@ -1843,22 +1795,6 @@
    "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
    "s": "Available",
    "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286944/"
-  },
-  "22286947": {
-   "g": "4263759|carpa circo rebelde de navidad",
-   "i": "2026-12-27T12:00:00+01:00",
-   "n": "Circo Rebelde de Navidad",
-   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286947/"
-  },
-  "22286948": {
-   "g": "4263759|carpa circo rebelde de navidad",
-   "i": "2026-12-26T17:00:00+01:00",
-   "n": "Circo Rebelde de Navidad",
-   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286948/"
   },
   "22286972": {
    "g": "4263759|carpa circo rebelde de navidad",
@@ -2604,14 +2540,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/mescalina-popdisaster-sala-moon-valencia-22507481/"
   },
-  "22530195": {
-   "g": "4277289|discoteca enjoy",
-   "i": "2026-12-26T19:00:00+01:00",
-   "n": "Tropicana de Valencia",
-   "r": "Discoteca Enjoy · Valencia",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tropicana-de-valencia-discoteca-enjoy-22530195/"
-  },
   "22531407": {
    "g": "4249825|roig arena",
    "i": "2027-05-28T20:30:00+02:00",
@@ -2700,6 +2628,14 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/recalculando-aldaia-cinesa-bonaire-22562782/"
   },
+  "22563244": {
+   "g": "4319532|teatro carolina",
+   "i": "2027-02-26T18:45:00+01:00",
+   "n": "Te falta mili - Rubén Calvo",
+   "r": "Teatro Carolina · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/te-falta-mili-ruben-calvo-teatro-carolina-teatro-carolina-22563244/"
+  },
   "22563362": {
    "g": "4319578|real club nautico de castellon",
    "i": "2027-07-24T22:00:00+02:00",
@@ -2756,6 +2692,5 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/la-cena-criminal-bodega-besalduch-valls-bellmunt-22582525/"
   }
- },
- "lista_pend": "be612f51745d"
+ }
 }
