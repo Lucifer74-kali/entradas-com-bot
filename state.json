@@ -669,6 +669,7 @@
   "3673542|rex sala siglo xxi",
   "3690098|loco club",
   "3757981|sala rock city",
+  "3822213|teatro olympia",
   "3840914|bohemia",
   "3875390|roig arena",
   "3956454|bohemia",
@@ -2704,5 +2705,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/la-cena-criminal-bodega-besalduch-valls-bellmunt-22582525/"
   }
- }
+ },
+ "lista_pend": "8a0ad943d976"
 }
