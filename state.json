@@ -736,6 +736,7 @@
   "4307875|bar nuevo cuenca",
   "4309664|bar mirlo",
   "4312538|palau alameda",
+  "4318421|teatro olympia",
   "4318837|cinesa bonaire",
   "4319532|teatro carolina",
   "4319578|real club nautico de castellon",
@@ -2673,5 +2674,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/la-cena-criminal-bodega-besalduch-valls-bellmunt-22582525/"
   }
- }
+ },
+ "lista_pend": "913704757387"
 }
