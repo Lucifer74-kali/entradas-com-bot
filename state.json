@@ -1001,30 +1001,6 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/los-invaders-sala-terra-22066047/"
   },
-  "22078511": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-27T16:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078511/"
-  },
-  "22078512": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-27T17:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078512/"
-  },
-  "22078513": {
-   "g": "3102349|magic museum by yunke",
-   "i": "2026-12-28T18:00:00+01:00",
-   "n": "Tour Museo de la Magia",
-   "r": "Magic Museum by Yunke · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/tour-museo-de-la-magia-magicmuseum-magic-museum-by-yunke-22078513/"
-  },
   "22078514": {
    "g": "3102349|magic museum by yunke",
    "i": "2026-12-29T18:00:00+01:00",
@@ -1768,22 +1744,6 @@
    "r": "Teatro Carolina · Valencia",
    "s": "Available",
    "u": "https://www.entradas.com/event/tabu-dani-ales-valencia-teatro-carolina-22269044/"
-  },
-  "22286934": {
-   "g": "4263759|carpa circo rebelde de navidad",
-   "i": "2026-12-28T19:00:00+01:00",
-   "n": "Circo Rebelde de Navidad",
-   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286934/"
-  },
-  "22286935": {
-   "g": "4263759|carpa circo rebelde de navidad",
-   "i": "2026-12-27T18:00:00+01:00",
-   "n": "Circo Rebelde de Navidad",
-   "r": "Carpa Circo Rebelde de Navidad · Castellón de la Plana",
-   "s": "Available",
-   "u": "https://www.entradas.com/event/circo-rebelde-de-navidad-carpa-circo-rebelde-de-navidad-22286935/"
   },
   "22286936": {
    "g": "4263759|carpa circo rebelde de navidad",
@@ -2625,6 +2585,14 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/poetas-puestos-sala-moon-valencia-22557058/"
   },
+  "22558664": {
+   "g": "3822213|teatro olympia",
+   "i": "2027-05-24T19:00:00+02:00",
+   "n": "Un Mentes Expertas de Borja Vilaseca",
+   "r": "Teatro Olympia · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/un-mentes-expertas-de-borja-vilaseca-teatro-olympia-22558664/"
+  },
   "22559853": {
    "g": "3990220|teatro carolina",
    "i": "2027-02-26T20:45:00+01:00",
@@ -2705,6 +2673,5 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/la-cena-criminal-bodega-besalduch-valls-bellmunt-22582525/"
   }
- },
- "lista_pend": "8a0ad943d976"
+ }
 }
