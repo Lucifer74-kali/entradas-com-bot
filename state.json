@@ -2586,6 +2586,14 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/poetas-puestos-sala-moon-valencia-22557058/"
   },
+  "22558662": {
+   "g": "4318421|teatro olympia",
+   "i": "2027-03-08T19:00:00+01:00",
+   "n": "Un Mentes Expertas de Eduardo Martín",
+   "r": "Teatro Olympia · Valencia",
+   "s": "Available",
+   "u": "https://www.entradas.com/event/un-mentes-expertas-de-eduardo-martin-teatro-olympia-22558662/"
+  },
   "22558664": {
    "g": "3822213|teatro olympia",
    "i": "2027-05-24T19:00:00+02:00",
@@ -2674,6 +2682,5 @@
    "s": "Available",
    "u": "https://www.entradas.com/event/la-cena-criminal-bodega-besalduch-valls-bellmunt-22582525/"
   }
- },
- "lista_pend": "913704757387"
+ }
 }
